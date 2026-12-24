@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.1",
+  "installer": "KI-Organizer-1.0.1-Windows-x64.exe",
+  "sha256": "c03ded221dbfd478f3867e83c3032205a45cf58fb0eab382832b261527d3be58",
+  "size": 82330009,
+  "notes": "Eingescannte PDF-Dateien werden über Seitenbilder gelesen; weitere Dokumenttypen: .md, .log, .json, .xml"
+}
